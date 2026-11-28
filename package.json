@@ -1,9 +1,29 @@
 {
   "name": "hookshot",
-  "version": "1.0.0",
-  "description": "Post a message to a Discord or Slack incoming webhook from the CLI.",
+  "version": "1.1.0",
+  "description": "Zero-dependency CLI to fire Discord, Slack, Mattermost, ntfy, and generic JSON webhooks.",
   "main": "hookshot.js",
-  "bin": { "hookshot": "./hookshot.js" },
-  "scripts": { "test": "node test.js" },
-  "license": "MIT"
+  "bin": {
+    "hookshot": "./hookshot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "webhook",
+    "discord",
+    "slack",
+    "mattermost",
+    "ntfy",
+    "cli",
+    "notifications"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Hinikaa/hookshot.git"
+  }
 }
